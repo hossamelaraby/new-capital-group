@@ -1,5 +1,17 @@
 {
   "version": 2,
+  "redirects": [
+    {
+      "source": "/documents/New_Capital_for_General_Supplies_-_Ahmed_Sharaf_El_Dien_ISO_9001-2015_Certificate_2026-2514.pdf",
+      "destination": "/documents/New_Capital_ISO_9001-2015_Certificate_EGY1091QMS.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/documents/New_Capital_for_General_Supplies_-_Ahmed_Sharaf_El_Dien_ISO_14001-2015_Certificate_2026-2515.pdf",
+      "destination": "/documents/New_Capital_ISO_14001-2015_Certificate_EGY455EMS.pdf",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

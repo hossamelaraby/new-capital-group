@@ -516,18 +516,18 @@ export const Home: React.FC = () => {
                 }
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
                 <div className="p-4 rounded-xl border border-[#DCD3C5] bg-[#F3F0E9] space-y-1.5">
                   <span className="text-xs font-bold text-[#123D40]">ISO 9001:2015</span>
                   <p className="text-[11px] text-[#687174]">نظام إدارة الجودة في التوريدات العمومية</p>
                   <a 
-                    href="/documents/New_Capital_for_General_Supplies_-_Ahmed_Sharaf_El_Dien_ISO_9001-2015_Certificate_2026-2514.pdf"
+                    href="/documents/New_Capital_ISO_9001-2015_Certificate_EGY1091QMS.pdf"
                     target="_blank" 
                     rel="noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#B96543] hover:underline pt-1"
                   >
                     <FileDown className="w-3.5 h-3.5" />
-                    <span>تحميل الشهادة (PDF)</span>
+                    <span>{isAr ? 'تحميل الشهادة (PDF)' : 'Download PDF'}</span>
                   </a>
                 </div>
 
@@ -535,13 +535,27 @@ export const Home: React.FC = () => {
                   <span className="text-xs font-bold text-[#123D40]">ISO 14001:2015</span>
                   <p className="text-[11px] text-[#687174]">نظام الإدارة البيئية والمسؤولية المستدامة</p>
                   <a 
-                    href="/documents/New_Capital_for_General_Supplies_-_Ahmed_Sharaf_El_Dien_ISO_14001-2015_Certificate_2026-2515.pdf"
+                    href="/documents/New_Capital_ISO_14001-2015_Certificate_EGY455EMS.pdf"
                     target="_blank" 
                     rel="noreferrer"
                     className="inline-flex items-center gap-1 text-xs font-bold text-[#B96543] hover:underline pt-1"
                   >
                     <FileDown className="w-3.5 h-3.5" />
-                    <span>تحميل الشهادة (PDF)</span>
+                    <span>{isAr ? 'تحميل الشهادة (PDF)' : 'Download PDF'}</span>
+                  </a>
+                </div>
+
+                <div className="p-4 rounded-xl border border-[#DCD3C5] bg-[#F3F0E9] space-y-1.5">
+                  <span className="text-xs font-bold text-[#123D40]">{isAr ? 'اعتماد الهيئة العامة (EOS)' : 'EOS Verification'}</span>
+                  <p className="text-[11px] text-[#687174]">{isAr ? 'خطابات تسجيل الهيئة المصرية للمواصفات والجودة' : 'Official EOS registration letters (13142)'}</p>
+                  <a 
+                    href="/documents/EOS_ISO_9001_and_14001_Registration_Letters_2026.pdf"
+                    target="_blank" 
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-bold text-[#B96543] hover:underline pt-1"
+                  >
+                    <FileDown className="w-3.5 h-3.5" />
+                    <span>{isAr ? 'تحميل الخطابات (PDF)' : 'Download Letters'}</span>
                   </a>
                 </div>
               </div>

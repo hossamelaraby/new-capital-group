@@ -20,8 +20,8 @@ export const Quality: React.FC = () => {
         </h1>
         <p className="text-sm text-[#687174] max-w-3xl leading-relaxed">
           {isAr
-            ? 'تلتزم شركة العاصمة الجديدة للتوريدات العمومية لأحمد شرف الدين بأعلى معايير إدارة الجودة والتوافق البيئي في عمليات التوريد والتخزين وخدمة مشروعات المقاولات الكبرى في مصر.'
-            : 'New Capital for General Supplies adheres to verified international quality and environmental management standards in safety product sourcing, warehouse control, and project logistics.'
+            ? 'تلتزم شركة العاصمة الجديدة للتوريدات العمومية والتصدير وإدارة المزارع بأعلى معايير إدارة الجودة والتوافق البيئي المعتمدة والمسجلة بالهيئة المصرية العامة للمواصفات والجودة (EOS) في عمليات التوريد والتخزين وخدمة مشروعات المقاولات الكبرى في مصر.'
+            : 'New Capital for General Supplies, Export and Farm Management adheres to verified international quality and environmental management standards registered with EOS in safety product sourcing, warehouse control, and project logistics.'
           }
         </p>
       </div>
@@ -67,7 +67,7 @@ export const Quality: React.FC = () => {
       </div>
 
       {/* ISO Certificates & Laboratory Reports Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {certificates.map(cert => (
           <div 
             key={cert.id}

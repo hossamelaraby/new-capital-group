@@ -164,10 +164,21 @@ export const DataProvider: React.FC<{ children: React.ReactNode }> = ({ children
       if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          // Merge any newly introduced initial documents (like official test reports) that aren't yet in local storage
-          const existingIds = new Set(parsed.map((d: DocumentItem) => d.id));
+          // Sync updated official ISO documents when stored items still reference superseded PDFs,
+          // and merge any newly introduced initial documents that aren't yet in local storage.
+          const syncedSeedIds = new Set(['doc-iso-9001', 'doc-iso-14001']);
+          const updated = parsed.map((d: DocumentItem) => {
+            if (syncedSeedIds.has(d.id)) {
+              const latest = initialDocuments.find(initDoc => initDoc.id === d.id);
+              if (latest && d.fileUrl !== latest.fileUrl) {
+                return latest;
+              }
+            }
+            return d;
+          });
+          const existingIds = new Set(updated.map((d: DocumentItem) => d.id));
           const missing = initialDocuments.filter(d => !existingIds.has(d.id));
-          return [...parsed, ...missing];
+          return [...updated, ...missing];
         }
       }
     } catch {
